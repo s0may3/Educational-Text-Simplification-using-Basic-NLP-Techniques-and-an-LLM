@@ -1,0 +1,35 @@
+{
+  "id": "T02",
+  "topic": "Vector Semantics",
+  "rule_based_text": "\"One common kind of relatedness between words is if they belong to the same semantic field. A semantic field is a set of words. Words cover a particular semantic domain and bear structured relations with each other. For example, words might be\nrelated by being in the semantic field of hospitals (surgeon, scalpel, nurse, anesthetic, hospital), restaurants (server, menu, plate, food, chef), or houses (door, roof, kitchen, family, bed). Semantic fields are also related to topic models, like Latent Dirichlet Allocation, LDA. Latent Dirichlet Allocation apply unsupervised learning on large sets of texts to induce sets of associated words from text. Semantic fields and topic models are very useful tools for find topical structure in documents.\"",
+  "hybrid_text": "One common way words are related is by belonging to the same semantic field. A semantic field is a set of words that covers a specific topic or semantic domain and has clear connections among them. For instance, words like 'surgeon,' 'scalpel,' 'nurse,' 'anesthetic,' and 'hospital' are related because they are all part of the 'hospitals' semantic field. Other examples include the 'restaurants' field (server, menu, plate, food, chef) or the 'houses' field (door, roof, kitchen, family, bed).\n\nSemantic fields are also connected to topic models, such as Latent Dirichlet Allocation (LDA). LDA applies unsupervised learning to large sets of texts to discover groups of associated words. Both semantic fields and topic models are very useful tools for finding the topical structure in documents.",
+  "original_analysis": {
+    "Words": 114,
+    "Sentences": 5,
+    "Average Sentence Length": 22.8,
+    "Flesch Reading Ease": 38.98,
+    "Flesch-Kincaid Grade": 13.49,
+    "Lexical Diversity": 0.74,
+    "Stop Word Ratio": 0.37
+  },
+  "rule_based_analysis": {
+    "Words": 116,
+    "Sentences": 7,
+    "Average Sentence Length": 16.57,
+    "Flesch Reading Ease": 44.88,
+    "Flesch-Kincaid Grade": 11.12,
+    "Lexical Diversity": 0.72,
+    "Stop Word Ratio": 0.34
+  },
+  "hybrid_analysis": {
+    "Words": 124,
+    "Sentences": 7,
+    "Average Sentence Length": 17.71,
+    "Flesch Reading Ease": 49.67,
+    "Flesch-Kincaid Grade": 10.73,
+    "Lexical Diversity": 0.69,
+    "Stop Word Ratio": 0.39
+  },
+  "split_count": 2,
+  "replaced_count": 2
+}

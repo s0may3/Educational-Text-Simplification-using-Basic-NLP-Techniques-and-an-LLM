@@ -1,0 +1,36 @@
+
+You are an expert in simplifying academic educational texts.
+
+Target audience:
+First-year university students.
+
+Readability Analysis:
+- Flesch Reading Ease: 47.48
+- Flesch-Kincaid Grade Level: 14.15
+- Average Sentence Length: 30.50 words
+- Potentially Complex Sentences: 2
+
+Detected Complex Sentences:
+- Sentence 1 (34 words): "The simplicity of the encoder-decoder model is its clean separation of the encoder—
+which builds a representation of the source text—from the decoder, which uses this
+context to generate a target text.
+- Sentence 3 (40 words): This final hidden state is thus acting as a bottleneck: it must represent absolutely
+everything about the meaning of the source text, since the only thing the decoder
+knows about the source text is what’s in this context vector (Fig. 13.20).
+
+Instructions:
+Rewrite the following educational text so that it becomes easier to understand.
+Pay special attention to the detected complex sentences.
+Preserve all Natural Language Processing terminology.
+Do not change the original meaning.
+Return only the rewritten text.
+Text:
+"The simplicity of the encoder-decoder model is its clean separation of the encoder—
+which builds a representation of the source text—from the decoder, which uses this
+context to generate a target text. In the model as we’ve described it so far, this
+context vector is hn, the hidden state of the last (nth) time step of the source text.
+This final hidden state is thus acting as a bottleneck: it must represent absolutely
+everything about the meaning of the source text, since the only thing the decoder
+knows about the source text is what’s in this context vector (Fig. 13.20). Information
+at the beginning of the sentence, especially for long sentences, may not be equally
+well represented in the context vector."

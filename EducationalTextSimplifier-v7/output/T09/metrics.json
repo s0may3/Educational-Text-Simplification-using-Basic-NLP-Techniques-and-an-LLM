@@ -1,0 +1,21 @@
+{
+    "original": {
+        "Words": 95,
+        "Sentences": 4,
+        "Average Sentence Length": 23.75,
+        "Flesch Reading Ease": 34.96,
+        "Flesch-Kincaid Grade": 14.16,
+        "Lexical Diversity": 0.67,
+        "Stop Word Ratio": 0.36
+    },
+    "simplified": {
+        "Words": 104,
+        "Sentences": 5,
+        "Average Sentence Length": 20.8,
+        "Flesch Reading Ease": 48.3,
+        "Flesch-Kincaid Grade": 11.44,
+        "Lexical Diversity": 0.62,
+        "Stop Word Ratio": 0.39
+    },
+    "complex_sentence_count": 1
+}

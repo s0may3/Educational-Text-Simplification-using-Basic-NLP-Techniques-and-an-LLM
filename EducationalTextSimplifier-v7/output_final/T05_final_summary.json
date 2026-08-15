@@ -1,0 +1,44 @@
+{
+  "id": "T05",
+  "topic": "Large Language Model Pretraining",
+  "original_text": "\"What made the modern NLP revolution possible is that large language models\ncan learn all this knowledge of language, context, and the world simply by being\ntaught to predict the next word, again and again, based on context, in a (very) large\ncorpus of text. In this chapter and the next we formalize this idea that we\u2019ll call\npretraining pretraining\u2014learning knowledge about language and the world from iteratively\npredicting tokens in vast amounts of text\u2014and call the resulting pretrained models\nlarge language models. Large language models exhibit remarkable performance on\nnatural language tasks because of the knowledge they learn in pretraining.\"",
+  "rule_based_text": "\"What made the modern NLP revolution possible is that large language models\ncan learn all this knowledge of language, context, and the world simply by being\ntaught to predict the next word, again and again, based on context, in a (very) large\ncorpus of text. In this chapter and the next we formalize this idea that we\u2019ll call\npretraining pretraining\u2014learning knowledge about language and the world from iteratively\npromise tokens in vast amounts of text\u2014and call the resulting pretrained models\nlarge language models. Large language models exhibit remarkable performance on natural language tasks because of the knowledge.\". The knowledge they learn in pretraining.",
+  "hybrid_text": "The modern NLP revolution became possible because large language models (LLMs) can learn a vast amount about language, context, and the world. They achieve this by repeatedly predicting the next word within a very large collection of text, always based on its surrounding context. In this chapter and the next, we will formally explain this process, which we call **pretraining**. Pretraining means learning knowledge about language and the world by iteratively predicting tokens (parts of words or words themselves) from vast amounts of text. The models that emerge from this process are known as large language models. Large language models perform remarkably well on natural language tasks thanks to the knowledge they gain during pretraining.",
+  "glossary": {
+    "large language model": "A neural network trained on huge amounts of text that can predict, generate, and understand language.",
+    "pretraining": "Training a language model on a large, general text corpus before adapting it to a specific task.",
+    "token": "A single unit of text (often a word or part of a word) produced by tokenization."
+  },
+  "metrics": [
+    {
+      "Stage": "Original",
+      "Words": 103,
+      "Sentences": 3,
+      "Average Sentence Length": 34.33,
+      "Flesch Reading Ease": 35.29,
+      "Flesch-Kincaid Grade": 16.7,
+      "Lexical Diversity": 0.58,
+      "Stop Word Ratio": 0.48
+    },
+    {
+      "Stage": "Rule-Based",
+      "Words": 105,
+      "Sentences": 4,
+      "Average Sentence Length": 26.25,
+      "Flesch Reading Ease": 44.35,
+      "Flesch-Kincaid Grade": 13.47,
+      "Lexical Diversity": 0.57,
+      "Stop Word Ratio": 0.48
+    },
+    {
+      "Stage": "Hybrid",
+      "Words": 115,
+      "Sentences": 6,
+      "Average Sentence Length": 19.17,
+      "Flesch Reading Ease": 52.76,
+      "Flesch-Kincaid Grade": 10.66,
+      "Lexical Diversity": 0.63,
+      "Stop Word Ratio": 0.46
+    }
+  ]
+}

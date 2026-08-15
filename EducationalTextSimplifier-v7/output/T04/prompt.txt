@@ -1,0 +1,27 @@
+
+You are an expert in simplifying academic educational texts.
+
+Target audience:
+First-year university students.
+
+Readability Analysis:
+- Flesch Reading Ease: 45.32
+- Flesch-Kincaid Grade Level: 11.78
+- Average Sentence Length: 22.40 words
+- Potentially Complex Sentences: 2
+
+Detected Complex Sentences:
+- Sentence 2 (30 words): The skip-gram algorithm is one of two algorithms in a software package called word2vec, and so sometimes the algorithm is loosely referred to as word2vec (Mikolov et al. 2013a, Mikolov et al.
+2013b).
+- Sentence 5 (29 words): In Chapter 9 we’ll introduce methods for learning dynamic contextual embeddings like the popular family of BERT representations, in which the vector for each word is different in different contexts."
+
+Instructions:
+Rewrite the following educational text so that it becomes easier to understand.
+Pay special attention to the detected complex sentences.
+Preserve all Natural Language Processing terminology.
+Do not change the original meaning.
+Return only the rewritten text.
+Text:
+"In this section we introduce one method for computing embeddings: skip-gram
+SGNS with negative sampling, sometimes called SGNS. The skip-gram algorithm is one of two algorithms in a software package called word2vec, and so sometimes the algorithm is loosely referred to as word2vec (Mikolov et al. 2013a, Mikolov et al.
+2013b). The word2vec methods are fast, efficient to train, and easily available online with code and pretrained embeddings. Word2vec embeddings are static embeddings, meaning that the method learns one fixed embedding for each word in the vocabulary. In Chapter 9 we’ll introduce methods for learning dynamic contextual embeddings like the popular family of BERT representations, in which the vector for each word is different in different contexts."

@@ -1,0 +1,35 @@
+{
+  "id": "T09",
+  "topic": "Text to speech",
+  "rule_based_text": "\"Modern TTS systems are based around converting the waveform into a sequence of\ndistinct audio tokens. This idea of manipulating distinct audio tokens is also useful for other speech-enabled systems like spoken language modelsspoken question answering. Spoken language models take text or speech input and can generate text or speech output to solve tasks like speechto-speech translation, diarization, or. Having distinct\ntokens means that we can make use of language model technology, since language\nmodels are specialized for sequences of distinct tokens. Audio tokenizers are thus\nan important component of the modern speech toolkit.\"",
+  "hybrid_text": "Modern Text-to-Speech (TTS) systems work by changing sound waves (waveforms) into individual, identifiable sound units called 'audio tokens.' This method of using these distinct audio tokens is also valuable for other systems that process speech, such as spoken language models and spoken question answering. Spoken language models take either text or speech as input. They can then create text or speech output to accomplish tasks like translating speech directly into another language, identifying who is speaking in a recording (diarization), or other similar functions. Because we have these clear, individual tokens, we can use existing language model technology. This is because language models are designed to work specifically with sequences of distinct tokens. Therefore, audio tokenizers are a crucial part of today's tools for speech processing.",
+  "original_analysis": {
+    "Words": 95,
+    "Sentences": 4,
+    "Average Sentence Length": 23.75,
+    "Flesch Reading Ease": 34.96,
+    "Flesch-Kincaid Grade": 14.16,
+    "Lexical Diversity": 0.67,
+    "Stop Word Ratio": 0.36
+  },
+  "rule_based_analysis": {
+    "Words": 96,
+    "Sentences": 5,
+    "Average Sentence Length": 19.2,
+    "Flesch Reading Ease": 37.45,
+    "Flesch-Kincaid Grade": 12.71,
+    "Lexical Diversity": 0.67,
+    "Stop Word Ratio": 0.34
+  },
+  "hybrid_analysis": {
+    "Words": 128,
+    "Sentences": 7,
+    "Average Sentence Length": 18.29,
+    "Flesch Reading Ease": 35.48,
+    "Flesch-Kincaid Grade": 12.78,
+    "Lexical Diversity": 0.66,
+    "Stop Word Ratio": 0.4
+  },
+  "split_count": 1,
+  "replaced_count": 4
+}

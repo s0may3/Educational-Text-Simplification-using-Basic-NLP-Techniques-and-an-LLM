@@ -1,0 +1,26 @@
+
+You are an expert in simplifying academic educational texts.
+
+Target audience:
+First-year university students.
+
+Readability Analysis:
+- Flesch Reading Ease: 31.01
+- Flesch-Kincaid Grade Level: 13.86
+- Average Sentence Length: 19.67 words
+- Potentially Complex Sentences: 4
+
+Detected Complex Sentences:
+- Sentence 1 (22 words): "In this chapter we introduce embeddings, vector representations of the meaning of words that are learned directly from word distributions in texts.
+- Sentence 3 (24 words): The static embeddings we introduce here underlie the more powerful dynamic or contextualized embeddings like BERT that we will see in Chapter 9 and Chapter 8.
+- Sentence 5 (20 words): Embeddings are also the first example in this book of representation learning, automatically learning useful representations of the input text.
+- Sentence 6 (26 words): Finding such self-supervised ways to learn representations of language, instead of creating representations by hand via feature engineering, is an important principle of modern NLP."
+
+Instructions:
+Rewrite the following educational text so that it becomes easier to understand.
+Pay special attention to the detected complex sentences.
+Preserve all Natural Language Processing terminology.
+Do not change the original meaning.
+Return only the rewritten text.
+Text:
+"In this chapter we introduce embeddings, vector representations of the meaning of words that are learned directly from word distributions in texts. Embeddings lie at the heart of large language models and other modern applications. The static embeddings we introduce here underlie the more powerful dynamic or contextualized embeddings like BERT that we will see in Chapter 9 and Chapter 8. The linguistic field that studies embeddings and their meanings is called vector semantics. Embeddings are also the first example in this book of representation learning, automatically learning useful representations of the input text. Finding such self-supervised ways to learn representations of language, instead of creating representations by hand via feature engineering, is an important principle of modern NLP."

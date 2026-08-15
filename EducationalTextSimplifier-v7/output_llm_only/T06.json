@@ -1,0 +1,23 @@
+{
+  "id": "T06",
+  "topic": "Encoder Models (BERT)",
+  "simplified_text": "The encoder takes as input a sequence of tokens and outputs a vector representation for each token. Encoders are typically 'masked language models.' This means they learn by having a word hidden (masked out), and then they try to predict that missing word using the words around it. Masked language models like BERT, RoBERTA, and others in the BERT family are encoder models. Importantly, encoder models are not generative models; they don't create new text. Instead, encoder models are often used to build 'classifiers.' With classifiers, you give the model text as input, and it gives you a label as output \u2013 for instance, identifying the sentiment (like positive or negative), topic, or other categories. This is done by finetuning them (training them on supervised data). We\u2019ll introduce encoder models in Chapter 9.",
+  "original_analysis": {
+    "Words": 120,
+    "Sentences": 7,
+    "Average Sentence Length": 17.14,
+    "Flesch Reading Ease": 54.35,
+    "Flesch-Kincaid Grade": 9.97,
+    "Lexical Diversity": 0.62,
+    "Stop Word Ratio": 0.48
+  },
+  "simplified_analysis": {
+    "Words": 131,
+    "Sentences": 9,
+    "Average Sentence Length": 14.56,
+    "Flesch Reading Ease": 56.08,
+    "Flesch-Kincaid Grade": 9.08,
+    "Lexical Diversity": 0.66,
+    "Stop Word Ratio": 0.46
+  }
+}

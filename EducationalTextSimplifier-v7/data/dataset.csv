@@ -1,0 +1,58 @@
+﻿id,chapter,topic,source,original_text
+T01,5,Embeddings,"""Jurafsky and Martin, Speech and Language Processing""","""In this chapter we introduce embeddings, vector representations of the meaning of words that are learned directly from word distributions in texts. Embeddings lie at the heart of large language models and other modern applications. The static embeddings we introduce here underlie the more powerful dynamic or contextualized embeddings like BERT that we will see in Chapter 9 and Chapter 8. The linguistic field that studies embeddings and their meanings is called vector semantics. Embeddings are also the first example in this book of representation learning, automatically learning useful representations of the input text. Finding such self-supervised ways to learn representations of language, instead of creating representations by hand via feature engineering, is an important principle of modern NLP."""
+T02,5,Vector Semantics,Jurafsky & Martin – Speech and Language Processing,"""One common kind of relatedness between words is if they belong to the same semantic field. A semantic field is a set of words which cover a particular semantic domain and bear structured relations with each other. For example, words might be
+related by being in the semantic field of hospitals (surgeon, scalpel, nurse, anesthetic, hospital), restaurants (waiter, menu, plate, food, chef), or houses (door, roof, kitchen, family, bed). Semantic fields are also related to topic models, like Latent
+Dirichlet Allocation, LDA, which apply unsupervised learning on large sets of texts to induce sets of associated words from text. Semantic fields and topic models are very useful tools for discovering topical structure in documents."""
+T03,5,Word-Context Matrix,Jurafsky & Martin – Speech and Language Processing,"""Let’s now introduce the first way to compute word vector embeddings. This simplest vector model of meaning is based on the co-occurrence matrix, a way of representing how often words co-occur. We’ll define a particular kind of co-occurrence matrix, the word-context matrix, in which each row in the matrix represents a word
+matrix in the vocabulary and each column represents how often each other word in the vocabulary appears nearby. This matrix is thus of dimensionality |V|×|V| and eaccell records the number of times the row (target) word and the column (context) word co-occur nearby in some training corpus."""
+T04,5,Word2Vec (SGNS),Jurafsky & Martin – Speech and Language Processing,"""In this section we introduce one method for computing embeddings: skip-gram
+SGNS with negative sampling, sometimes called SGNS. The skip-gram algorithm is one of two algorithms in a software package called word2vec, and so sometimes the algorithm is loosely referred to as word2vec (Mikolov et al. 2013a, Mikolov et al.
+2013b). The word2vec methods are fast, efficient to train, and easily available online with code and pretrained embeddings. Word2vec embeddings are static embeddings, meaning that the method learns one fixed embedding for each word in the vocabulary. In Chapter 9 we’ll introduce methods for learning dynamic contextual embeddings like the popular family of BERT representations, in which the vector for each word is different in different contexts."""
+T05,7,Large Language Model Pretraining,Jurafsky & Martin – Speech and Language Processing,"""What made the modern NLP revolution possible is that large language models
+can learn all this knowledge of language, context, and the world simply by being
+taught to predict the next word, again and again, based on context, in a (very) large
+corpus of text. In this chapter and the next we formalize this idea that we’ll call
+pretraining pretraining—learning knowledge about language and the world from iteratively
+predicting tokens in vast amounts of text—and call the resulting pretrained models
+large language models. Large language models exhibit remarkable performance on
+natural language tasks because of the knowledge they learn in pretraining."""
+T06,7,Encoder Models (BERT),Jurafsky & Martin – Speech and Language Processing,"""The encoder takes as input a sequence of tokens and outputs a vector representation for each token. Encoders are usually masked language models, meaning
+they are trained by masking out a word, and learning to predict it by looking at surrounding words on both sides. Masked language models like BERT, RoBERTA, and
+others in the BERT family are encoder models. Encoder models are not generative
+models; they aren’t used to generate text. Instead encoder models are often used to
+create classifiers, for example where the input is text and the output is a label, for
+example for sentiment or topic or other classes. This is done by finetuning them
+(training them on supervised data). We’ll introduce encoder models in Chapter 9."""
+T07,13,Encoder–Decoder Architecture and the Bottleneck Problem,Jurafsky & Martin – Speech and Language Processing,"""The simplicity of the encoder-decoder model is its clean separation of the encoder—
+which builds a representation of the source text—from the decoder, which uses this
+context to generate a target text. In the model as we’ve described it so far, this
+context vector is hn, the hidden state of the last (nth) time step of the source text.
+This final hidden state is thus acting as a bottleneck: it must represent absolutely
+everything about the meaning of the source text, since the only thing the decoder
+knows about the source text is what’s in this context vector (Fig. 13.20). Information
+at the beginning of the sentence, especially for long sentences, may not be equally
+well represented in the context vector."""
+T08,9,Self-Attention in Transformers,Jurafsky & Martin – Speech and Language Processing,"""The core intuition of the transformer, and the component that distinguishes it
+from the feedforward layers we saw in Chapter 6, is this multi-head attention layer,
+also called a self-attention layer. Attention can be thought of as a way to build
+contextual representations of a token’s meaning by attending to and integrating
+information from surrounding tokens, helping the model learn how tokens relate to
+each other over large spans. It can also be thought of as a way to move information
+from one residual stream to another, augmenting the stream at one token position
+with information from another token position."""
+T09,16,Text to speech,Jurafsky & Martin – Speech and Language Processing,"""Modern TTS systems are based around converting the waveform into a sequence of
+discrete audio tokens. This idea of manipulating discrete audio tokens is also useful
+for other speech-enabled systems like spoken language models, which take text
+or speech input and can generate text or speech output to solve tasks like speechto-speech translation, diarization, or spoken question answering. Having discrete
+tokens means that we can make use of language model technology, since language
+models are specialized for sequences of discrete tokens. Audio tokenizers are thus
+an important component of the modern speech toolkit."""
+T10,10,Instruction Tuning and Supervised Fine-Tuning (SFT),Jurafsky & Martin – Speech and Language Processing,"""Instruction tuning is a form of supervised learning where the training data consists of instructions and we continue training the model on them using the same
+language modeling objective used to train the original model. In the case of causal
+models, this is just the standard guess-the-next-token objective. The training corpus
+of instructions is simply treated as additional training data, and the gradient-based
+updates are generated using cross-entropy loss as in the original model training.
+Even though it is trained to predict the next token (which we traditionally think of
+SFT as self-supervised), we call this method supervised fine tuning (or SFT) because
+unlike in pretraining, each instruction or question in the instruction tuning data has
+a supervised objective: a correct answer to the question or a response to the instruction."""

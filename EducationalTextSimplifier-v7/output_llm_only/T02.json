@@ -1,0 +1,23 @@
+{
+  "id": "T02",
+  "topic": "Vector Semantics",
+  "simplified_text": "One common way words are related is if they belong to the same semantic field. A semantic field is a group of words that all relate to a specific topic or idea and are connected in particular ways. For example, words like 'surgeon,' 'scalpel,' 'nurse,' 'anesthetic,' and 'hospital' all belong to the semantic field of hospitals. Other examples include the semantic field of restaurants ('waiter,' 'menu,' 'plate,' 'food,' 'chef') or houses ('door,' 'roof,' 'kitchen,' 'family,' 'bed'). Semantic fields are also connected to topic models, such as Latent Dirichlet Allocation (LDA). These models use unsupervised learning on large collections of texts to discover groups of associated words. Both semantic fields and topic models are very useful tools for discovering topical structure in documents.",
+  "original_analysis": {
+    "Words": 114,
+    "Sentences": 5,
+    "Average Sentence Length": 22.8,
+    "Flesch Reading Ease": 38.98,
+    "Flesch-Kincaid Grade": 13.49,
+    "Lexical Diversity": 0.74,
+    "Stop Word Ratio": 0.37
+  },
+  "simplified_analysis": {
+    "Words": 122,
+    "Sentences": 7,
+    "Average Sentence Length": 17.43,
+    "Flesch Reading Ease": 44.91,
+    "Flesch-Kincaid Grade": 11.33,
+    "Lexical Diversity": 0.67,
+    "Stop Word Ratio": 0.38
+  }
+}

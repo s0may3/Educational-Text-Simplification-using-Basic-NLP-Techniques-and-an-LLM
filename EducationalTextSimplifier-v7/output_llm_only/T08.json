@@ -1,0 +1,23 @@
+{
+  "id": "T08",
+  "topic": "Self-Attention in Transformers",
+  "simplified_text": "The core idea behind the transformer, and what makes it different from the feedforward layers we discussed in Chapter 6, is the multi-head attention layer. This is also known as a self-attention layer. Think of attention as a method to understand a token's meaning better by looking at its surroundings. It gathers and combines information from nearby tokens. This helps the model figure out how different tokens relate to each other, even if they are far apart in the text. Another way to view attention is that it moves information between different residual streams. This allows information from one token's position to enhance or add to the information at another token's position.",
+  "original_analysis": {
+    "Words": 101,
+    "Sentences": 3,
+    "Average Sentence Length": 33.67,
+    "Flesch Reading Ease": 25.8,
+    "Flesch-Kincaid Grade": 17.94,
+    "Lexical Diversity": 0.62,
+    "Stop Word Ratio": 0.51
+  },
+  "simplified_analysis": {
+    "Words": 113,
+    "Sentences": 7,
+    "Average Sentence Length": 16.14,
+    "Flesch Reading Ease": 47.08,
+    "Flesch-Kincaid Grade": 10.67,
+    "Lexical Diversity": 0.66,
+    "Stop Word Ratio": 0.5
+  }
+}

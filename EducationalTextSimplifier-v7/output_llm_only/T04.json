@@ -1,0 +1,23 @@
+{
+  "id": "T04",
+  "topic": "Word2Vec (SGNS)",
+  "simplified_text": "In this section, we will look at one way to create embeddings: skip-gram SGNS with negative sampling, often just called SGNS. The skip-gram algorithm is actually one of two algorithms found within a software package named word2vec. Because of this, people sometimes informally use 'word2vec' to refer specifically to the skip-gram algorithm itself. The word2vec methods are fast, efficient to train, and you can easily find them online with existing code and pretrained embeddings. Word2vec embeddings are known as static embeddings. This means the method learns just one fixed embedding for each word in its vocabulary, no matter the context. However, in Chapter 9, we will introduce methods for learning dynamic contextual embeddings. A well-known example of these is the BERT family of representations. With dynamic contextual embeddings, the vector for a word changes depending on the context it appears in.",
+  "original_analysis": {
+    "Words": 112,
+    "Sentences": 5,
+    "Average Sentence Length": 22.4,
+    "Flesch Reading Ease": 45.32,
+    "Flesch-Kincaid Grade": 11.78,
+    "Lexical Diversity": 0.61,
+    "Stop Word Ratio": 0.42
+  },
+  "simplified_analysis": {
+    "Words": 140,
+    "Sentences": 9,
+    "Average Sentence Length": 15.56,
+    "Flesch Reading Ease": 47.53,
+    "Flesch-Kincaid Grade": 10.52,
+    "Lexical Diversity": 0.65,
+    "Stop Word Ratio": 0.47
+  }
+}

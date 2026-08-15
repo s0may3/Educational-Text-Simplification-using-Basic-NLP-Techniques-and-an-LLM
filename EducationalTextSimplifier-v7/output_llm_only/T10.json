@@ -1,0 +1,23 @@
+{
+  "id": "T10",
+  "topic": "Instruction Tuning and Supervised Fine-Tuning (SFT)",
+  "simplified_text": "Instruction tuning is a type of supervised learning. It involves training a model further using data that consists of specific instructions. The training uses the exact same language modeling objective as when the original model was first trained. For causal models, this objective is simply the standard 'guess-the-next-token' task. This collection of instructions, known as the training corpus, is treated as extra training data. The model's updates, which are gradient-based, are then generated using cross-entropy loss, just as during the original model's training.\n\nWe call this method **supervised fine tuning (SFT)**. This name might seem contradictory at first. Traditionally, training a model to predict the next token is considered a **self-supervised** task. However, SFT is *supervised* because of a key difference from **pretraining**: in the instruction tuning data, every instruction or question comes with a **supervised objective**. This objective is a correct answer or a specific response that the model is meant to learn.",
+  "original_analysis": {
+    "Words": 137,
+    "Sentences": 4,
+    "Average Sentence Length": 34.25,
+    "Flesch Reading Ease": 28.93,
+    "Flesch-Kincaid Grade": 17.36,
+    "Lexical Diversity": 0.55,
+    "Stop Word Ratio": 0.49
+  },
+  "simplified_analysis": {
+    "Words": 160,
+    "Sentences": 11,
+    "Average Sentence Length": 14.55,
+    "Flesch Reading Ease": 44.85,
+    "Flesch-Kincaid Grade": 10.48,
+    "Lexical Diversity": 0.57,
+    "Stop Word Ratio": 0.47
+  }
+}

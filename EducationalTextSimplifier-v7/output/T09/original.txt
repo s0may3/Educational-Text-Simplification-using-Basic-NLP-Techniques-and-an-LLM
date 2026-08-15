@@ -1,0 +1,7 @@
+"Modern TTS systems are based around converting the waveform into a sequence of
+discrete audio tokens. This idea of manipulating discrete audio tokens is also useful
+for other speech-enabled systems like spoken language models, which take text
+or speech input and can generate text or speech output to solve tasks like speechto-speech translation, diarization, or spoken question answering. Having discrete
+tokens means that we can make use of language model technology, since language
+models are specialized for sequences of discrete tokens. Audio tokenizers are thus
+an important component of the modern speech toolkit."

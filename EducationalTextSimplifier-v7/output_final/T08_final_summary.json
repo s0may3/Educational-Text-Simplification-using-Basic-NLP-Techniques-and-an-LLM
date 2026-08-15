@@ -1,0 +1,46 @@
+{
+  "id": "T08",
+  "topic": "Self-Attention in Transformers",
+  "original_text": "\"The core intuition of the transformer, and the component that distinguishes it\nfrom the feedforward layers we saw in Chapter 6, is this multi-head attention layer,\nalso called a self-attention layer. Attention can be thought of as a way to build\ncontextual representations of a token\u2019s meaning by attending to and integrating\ninformation from surrounding tokens, helping the model learn how tokens relate to\neach other over large spans. It can also be thought of as a way to move information\nfrom one residual stream to another, augmenting the stream at one token position\nwith information from another token position.\"",
+  "rule_based_text": "\"The core intuition of the transformer, and the component is this multi-head attention layer, also called a self-attention layer. The component tell it from the feedforward layers we saw in Chapter 6. Attention can be thought of as a way helping the model learn how tokens relate to each other over large spans. A way to build contextual representations of a token\u2019s meaning by attending to and incorporate information from surrounding tokens,. It can also be thought of as a way augmenting the stream at one token position with information from another token position.\". A way to move information from one residual stream to another.",
+  "hybrid_text": "At the heart of the transformer is the multi-head attention layer, which is also called a self-attention layer. This component is what sets transformers apart from the feedforward layers we saw in Chapter 6. Attention helps the model learn how different tokens relate to each other, even over long distances. It creates a richer, contextual understanding of a token's meaning by paying attention to and including information from surrounding tokens. You can also think of it as a way to enhance the data at one token's position with information from another token's position. In essence, it moves information from one residual stream to another.",
+  "glossary": {
+    "self-attention": "A mechanism that lets a model weigh how much every word in a sentence should influence every other word.",
+    "attention": "A mechanism that lets a neural network focus more on some parts of the input than others when making a prediction.",
+    "token": "A single unit of text (often a word or part of a word) produced by tokenization.",
+    "multi-head attention": "A version of attention that runs several attention computations in parallel, letting the model attend to different kinds of relationships at once.",
+    "transformer": "A neural network architecture built mainly from self-attention layers, used in most modern language models."
+  },
+  "metrics": [
+    {
+      "Stage": "Original",
+      "Words": 101,
+      "Sentences": 3,
+      "Average Sentence Length": 33.67,
+      "Flesch Reading Ease": 25.8,
+      "Flesch-Kincaid Grade": 17.94,
+      "Lexical Diversity": 0.62,
+      "Stop Word Ratio": 0.51
+    },
+    {
+      "Stage": "Rule-Based",
+      "Words": 106,
+      "Sentences": 6,
+      "Average Sentence Length": 17.67,
+      "Flesch Reading Ease": 45.66,
+      "Flesch-Kincaid Grade": 11.24,
+      "Lexical Diversity": 0.58,
+      "Stop Word Ratio": 0.51
+    },
+    {
+      "Stage": "Hybrid",
+      "Words": 105,
+      "Sentences": 6,
+      "Average Sentence Length": 17.5,
+      "Flesch Reading Ease": 42.01,
+      "Flesch-Kincaid Grade": 11.71,
+      "Lexical Diversity": 0.67,
+      "Stop Word Ratio": 0.5
+    }
+  ]
+}

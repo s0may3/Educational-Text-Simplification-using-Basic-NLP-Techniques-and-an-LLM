@@ -1,0 +1,28 @@
+
+You are an expert in simplifying academic educational texts.
+
+Target audience:
+First-year university students.
+
+Readability Analysis:
+- Flesch Reading Ease: 38.98
+- Flesch-Kincaid Grade Level: 13.49
+- Average Sentence Length: 22.80 words
+- Potentially Complex Sentences: 2
+
+Detected Complex Sentences:
+- Sentence 3 (32 words): For example, words might be
+related by being in the semantic field of hospitals (surgeon, scalpel, nurse, anesthetic, hospital), restaurants (waiter, menu, plate, food, chef), or houses (door, roof, kitchen, family, bed).
+- Sentence 4 (30 words): Semantic fields are also related to topic models, like Latent
+Dirichlet Allocation, LDA, which apply unsupervised learning on large sets of texts to induce sets of associated words from text.
+
+Instructions:
+Rewrite the following educational text so that it becomes easier to understand.
+Pay special attention to the detected complex sentences.
+Preserve all Natural Language Processing terminology.
+Do not change the original meaning.
+Return only the rewritten text.
+Text:
+"One common kind of relatedness between words is if they belong to the same semantic field. A semantic field is a set of words which cover a particular semantic domain and bear structured relations with each other. For example, words might be
+related by being in the semantic field of hospitals (surgeon, scalpel, nurse, anesthetic, hospital), restaurants (waiter, menu, plate, food, chef), or houses (door, roof, kitchen, family, bed). Semantic fields are also related to topic models, like Latent
+Dirichlet Allocation, LDA, which apply unsupervised learning on large sets of texts to induce sets of associated words from text. Semantic fields and topic models are very useful tools for discovering topical structure in documents."

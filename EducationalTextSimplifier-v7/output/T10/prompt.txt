@@ -1,0 +1,36 @@
+
+You are an expert in simplifying academic educational texts.
+
+Target audience:
+First-year university students.
+
+Readability Analysis:
+- Flesch Reading Ease: 28.93
+- Flesch-Kincaid Grade Level: 17.36
+- Average Sentence Length: 34.25 words
+- Potentially Complex Sentences: 2
+
+Detected Complex Sentences:
+- Sentence 1 (35 words): "Instruction tuning is a form of supervised learning where the training data consists of instructions and we continue training the model on them using the same
+language modeling objective used to train the original model.
+- Sentence 4 (57 words): Even though it is trained to predict the next token (which we traditionally think of
+SFT as self-supervised), we call this method supervised fine tuning (or SFT) because
+unlike in pretraining, each instruction or question in the instruction tuning data has
+a supervised objective: a correct answer to the question or a response to the instruction."
+
+Instructions:
+Rewrite the following educational text so that it becomes easier to understand.
+Pay special attention to the detected complex sentences.
+Preserve all Natural Language Processing terminology.
+Do not change the original meaning.
+Return only the rewritten text.
+Text:
+"Instruction tuning is a form of supervised learning where the training data consists of instructions and we continue training the model on them using the same
+language modeling objective used to train the original model. In the case of causal
+models, this is just the standard guess-the-next-token objective. The training corpus
+of instructions is simply treated as additional training data, and the gradient-based
+updates are generated using cross-entropy loss as in the original model training.
+Even though it is trained to predict the next token (which we traditionally think of
+SFT as self-supervised), we call this method supervised fine tuning (or SFT) because
+unlike in pretraining, each instruction or question in the instruction tuning data has
+a supervised objective: a correct answer to the question or a response to the instruction."

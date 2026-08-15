@@ -1,0 +1,23 @@
+{
+  "id": "T05",
+  "topic": "Large Language Model Pretraining",
+  "simplified_text": "The modern NLP revolution was made possible because large language models can learn extensive knowledge about language, context, and the world. They achieve this simply by being taught to repeatedly predict the next word, using the surrounding context, within a very large body of text (a corpus). In this chapter and the next, we will formally define this process. We call it \"pretraining.\" Pretraining involves learning about language and the world by repeatedly predicting \"tokens\" (like words or sub-words) in huge amounts of text. The models that complete this pretraining are then known as large language models. These large language models perform remarkably well on natural language tasks. This excellent performance comes from the knowledge they acquire during pretraining.",
+  "original_analysis": {
+    "Words": 103,
+    "Sentences": 3,
+    "Average Sentence Length": 34.33,
+    "Flesch Reading Ease": 35.29,
+    "Flesch-Kincaid Grade": 16.7,
+    "Lexical Diversity": 0.58,
+    "Stop Word Ratio": 0.48
+  },
+  "simplified_analysis": {
+    "Words": 120,
+    "Sentences": 8,
+    "Average Sentence Length": 15.0,
+    "Flesch Reading Ease": 53.11,
+    "Flesch-Kincaid Grade": 9.55,
+    "Lexical Diversity": 0.66,
+    "Stop Word Ratio": 0.45
+  }
+}

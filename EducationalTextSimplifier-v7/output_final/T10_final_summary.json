@@ -1,0 +1,46 @@
+{
+  "id": "T10",
+  "topic": "Instruction Tuning and Supervised Fine-Tuning (SFT)",
+  "original_text": "\"Instruction tuning is a form of supervised learning where the training data consists of instructions and we continue training the model on them using the same\nlanguage modeling objective used to train the original model. In the case of causal\nmodels, this is just the standard guess-the-next-token objective. The training corpus\nof instructions is simply treated as additional training data, and the gradient-based\nupdates are generated using cross-entropy loss as in the original model training.\nEven though it is trained to predict the next token (which we traditionally think of\nSFT as self-supervised), we call this method supervised fine tuning (or SFT) because\nunlike in pretraining, each instruction or question in the instruction tuning data has\na supervised objective: a correct answer to the question or a response to the instruction.\"",
+  "rule_based_text": "\"Instruction tuning is a form of supervised learning and we continue training the model on them using the same language modeling objective used to train the original model. Supervised learning where the training data consists of instructions. In the case of causal\nmodels, this is just the standard guess-the-next-token objective. The training corpus\nof instructions is simply treated as additional training data, and the gradient-based\nupdates are generated using cross-entropy loss as in the original model training.\n Even though it is trained to predict the next token (), we call this method supervised fine tuning (or SFT) because unlike in pretraining, each instruction or question in the instruction tuning data has a supervised objective: a correct answer to the question or a response to the instruction.\". The next token we traditionally think of SFT as self-supervised.",
+  "hybrid_text": "Instruction tuning is a type of supervised learning. During this process, we keep training the model using the same language modeling objective (goal) that was used to train the original model. Specifically, it's supervised learning where the training data is made up of instructions. For causal models, this objective simply means predicting the next token in a sequence. The collection of instructions used for training is treated as extra training data. Updates to the model are made using gradient-based methods, specifically with cross-entropy loss, just like in the initial model training.\n\nEven though the model is trained to predict the next token, we call this method Supervised Fine-Tuning (SFT). This is because, unlike during pretraining, each instruction or question in the instruction tuning data has a supervised objective: it comes with a correct answer or a specific response to the instruction. However, focusing on the next token prediction, SFT is traditionally thought of as self-supervised.",
+  "glossary": {
+    "pretraining": "Training a language model on a large, general text corpus before adapting it to a specific task.",
+    "token": "A single unit of text (often a word or part of a word) produced by tokenization.",
+    "instruction tuning": "Fine-tuning a language model on examples of instructions and correct responses, so it learns to follow instructions.",
+    "self-supervised": "A type of learning where the model creates its own training signal from raw data, without human labels.",
+    "supervised fine-tuning": "Fine-tuning a pretrained model using labeled examples, usually input-output pairs written by humans."
+  },
+  "metrics": [
+    {
+      "Stage": "Original",
+      "Words": 137,
+      "Sentences": 4,
+      "Average Sentence Length": 34.25,
+      "Flesch Reading Ease": 28.93,
+      "Flesch-Kincaid Grade": 17.36,
+      "Lexical Diversity": 0.55,
+      "Stop Word Ratio": 0.49
+    },
+    {
+      "Stage": "Rule-Based",
+      "Words": 141,
+      "Sentences": 6,
+      "Average Sentence Length": 23.5,
+      "Flesch Reading Ease": 38.61,
+      "Flesch-Kincaid Grade": 13.46,
+      "Lexical Diversity": 0.52,
+      "Stop Word Ratio": 0.48
+    },
+    {
+      "Stage": "Hybrid",
+      "Words": 159,
+      "Sentences": 9,
+      "Average Sentence Length": 17.67,
+      "Flesch Reading Ease": 45.26,
+      "Flesch-Kincaid Grade": 11.22,
+      "Lexical Diversity": 0.55,
+      "Stop Word Ratio": 0.49
+    }
+  ]
+}

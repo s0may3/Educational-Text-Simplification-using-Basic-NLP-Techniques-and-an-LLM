@@ -1,0 +1,26 @@
+
+You are an expert in simplifying academic educational texts.
+
+Target audience:
+First-year university students.
+
+Readability Analysis:
+- Flesch Reading Ease: 43.28
+- Flesch-Kincaid Grade Level: 13.37
+- Average Sentence Length: 25.75 words
+- Potentially Complex Sentences: 2
+
+Detected Complex Sentences:
+- Sentence 3 (41 words): We’ll define a particular kind of co-occurrence matrix, the word-context matrix, in which each row in the matrix represents a word
+matrix in the vocabulary and each column represents how often each other word in the vocabulary appears nearby.
+- Sentence 4 (29 words): This matrix is thus of dimensionality |V|×|V| and eaccell records the number of times the row (target) word and the column (context) word co-occur nearby in some training corpus."
+
+Instructions:
+Rewrite the following educational text so that it becomes easier to understand.
+Pay special attention to the detected complex sentences.
+Preserve all Natural Language Processing terminology.
+Do not change the original meaning.
+Return only the rewritten text.
+Text:
+"Let’s now introduce the first way to compute word vector embeddings. This simplest vector model of meaning is based on the co-occurrence matrix, a way of representing how often words co-occur. We’ll define a particular kind of co-occurrence matrix, the word-context matrix, in which each row in the matrix represents a word
+matrix in the vocabulary and each column represents how often each other word in the vocabulary appears nearby. This matrix is thus of dimensionality |V|×|V| and eaccell records the number of times the row (target) word and the column (context) word co-occur nearby in some training corpus."

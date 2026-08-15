@@ -1,0 +1,37 @@
+
+You are an expert in simplifying academic educational texts.
+
+Target audience:
+First-year university students.
+
+Readability Analysis:
+- Flesch Reading Ease: 35.29
+- Flesch-Kincaid Grade Level: 16.70
+- Average Sentence Length: 34.33 words
+- Potentially Complex Sentences: 2
+
+Detected Complex Sentences:
+- Sentence 1 (45 words): "What made the modern NLP revolution possible is that large language models
+can learn all this knowledge of language, context, and the world simply by being
+taught to predict the next word, again and again, based on context, in a (very) large
+corpus of text.
+- Sentence 2 (40 words): In this chapter and the next we formalize this idea that we’ll call
+pretraining pretraining—learning knowledge about language and the world from iteratively
+predicting tokens in vast amounts of text—and call the resulting pretrained models
+large language models.
+
+Instructions:
+Rewrite the following educational text so that it becomes easier to understand.
+Pay special attention to the detected complex sentences.
+Preserve all Natural Language Processing terminology.
+Do not change the original meaning.
+Return only the rewritten text.
+Text:
+"What made the modern NLP revolution possible is that large language models
+can learn all this knowledge of language, context, and the world simply by being
+taught to predict the next word, again and again, based on context, in a (very) large
+corpus of text. In this chapter and the next we formalize this idea that we’ll call
+pretraining pretraining—learning knowledge about language and the world from iteratively
+predicting tokens in vast amounts of text—and call the resulting pretrained models
+large language models. Large language models exhibit remarkable performance on
+natural language tasks because of the knowledge they learn in pretraining."

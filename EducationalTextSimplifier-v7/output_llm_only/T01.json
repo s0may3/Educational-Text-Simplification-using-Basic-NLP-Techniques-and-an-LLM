@@ -1,0 +1,23 @@
+{
+  "id": "T01",
+  "topic": "Embeddings",
+  "simplified_text": "In this chapter, we introduce 'embeddings.' These are vector representations \u2013 basically, sets of numbers \u2013 that capture the meaning of words. They are learned by analyzing how words appear and are used across many texts. Embeddings are crucial for large language models and other modern applications. The 'static embeddings' we discuss here serve as the foundation for more advanced 'dynamic' or 'contextualized embeddings,' such as BERT. We will explore these more powerful embeddings in Chapter 9 and Chapter 8. The linguistic field that studies embeddings and their meanings is called 'vector semantics.' Embeddings also represent our first example of 'representation learning' in this book. This means a system automatically learns to create helpful ways to understand the input text. A key principle of modern Natural Language Processing (NLP) is finding 'self-supervised' methods to learn language representations. This means the system learns on its own, rather than humans manually designing features through a process called 'feature engineering.'",
+  "original_analysis": {
+    "Words": 118,
+    "Sentences": 6,
+    "Average Sentence Length": 19.67,
+    "Flesch Reading Ease": 31.01,
+    "Flesch-Kincaid Grade": 13.86,
+    "Lexical Diversity": 0.66,
+    "Stop Word Ratio": 0.42
+  },
+  "simplified_analysis": {
+    "Words": 154,
+    "Sentences": 11,
+    "Average Sentence Length": 14.0,
+    "Flesch Reading Ease": 44.07,
+    "Flesch-Kincaid Grade": 10.61,
+    "Lexical Diversity": 0.68,
+    "Stop Word Ratio": 0.44
+  }
+}

@@ -1,0 +1,8 @@
+"The core intuition of the transformer, and the component that distinguishes it
+from the feedforward layers we saw in Chapter 6, is this multi-head attention layer,
+also called a self-attention layer. Attention can be thought of as a way to build
+contextual representations of a token’s meaning by attending to and integrating
+information from surrounding tokens, helping the model learn how tokens relate to
+each other over large spans. It can also be thought of as a way to move information
+from one residual stream to another, augmenting the stream at one token position
+with information from another token position."

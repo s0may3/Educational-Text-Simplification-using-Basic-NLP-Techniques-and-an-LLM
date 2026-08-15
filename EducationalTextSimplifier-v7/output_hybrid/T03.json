@@ -1,0 +1,35 @@
+{
+  "id": "T03",
+  "topic": "Word-Context Matrix",
+  "rule_based_text": "\"Let\u2019s now introduce the first way. The first way to figure word vector embeddings. This simplest vector model of meaning is based on the co-occurrence matrix, a way of representing how often words co-occur. We\u2019ll define a particular kind of co-occurrence matrix, the word-context matrix. The word-context matrix in which each row in the matrix represents a word matrix in the vocabulary and each column represents how often each other word in the vocabulary appears nearby. This matrix is thus of dimensionality |V|\u00d7|V| and eaccell records the number of times the row (target) word and the column (context) word co-occur nearby in some training corpus.\"",
+  "hybrid_text": "Let\u2019s now introduce the first way to figure out **word vector embeddings**. This simplest **vector model of meaning** relies on the **co-occurrence matrix**, which shows how often words appear together. We\u2019ll define a specific kind of co-occurrence matrix: the **word-context matrix**.\n\nIn the word-context matrix:\n*   Each row represents a specific word from our **vocabulary**.\n*   Each column represents another word from that same **vocabulary**.\n\nThis means the matrix has a size of |V|\u00d7|V|, where |V| is the size of the vocabulary. Each cell in this matrix records how many times the row word (the **target word**) and the column word (the **context word**) appear near each other within a **training corpus**.",
+  "original_analysis": {
+    "Words": 103,
+    "Sentences": 4,
+    "Average Sentence Length": 25.75,
+    "Flesch Reading Ease": 43.28,
+    "Flesch-Kincaid Grade": 13.37,
+    "Lexical Diversity": 0.52,
+    "Stop Word Ratio": 0.44
+  },
+  "rule_based_analysis": {
+    "Words": 110,
+    "Sentences": 6,
+    "Average Sentence Length": 18.33,
+    "Flesch Reading Ease": 51.3,
+    "Flesch-Kincaid Grade": 10.45,
+    "Lexical Diversity": 0.49,
+    "Stop Word Ratio": 0.44
+  },
+  "hybrid_analysis": {
+    "Words": 112,
+    "Sentences": 7,
+    "Average Sentence Length": 16.0,
+    "Flesch Reading Ease": 57.06,
+    "Flesch-Kincaid Grade": 9.2,
+    "Lexical Diversity": 0.55,
+    "Stop Word Ratio": 0.46
+  },
+  "split_count": 2,
+  "replaced_count": 1
+}

@@ -1,0 +1,33 @@
+
+You are an expert in simplifying academic educational texts.
+
+Target audience:
+First-year university students.
+
+Readability Analysis:
+- Flesch Reading Ease: 54.35
+- Flesch-Kincaid Grade Level: 9.97
+- Average Sentence Length: 17.14 words
+- Potentially Complex Sentences: 2
+
+Detected Complex Sentences:
+- Sentence 2 (28 words): Encoders are usually masked language models, meaning
+they are trained by masking out a word, and learning to predict it by looking at surrounding words on both sides.
+- Sentence 5 (31 words): Instead encoder models are often used to
+create classifiers, for example where the input is text and the output is a label, for
+example for sentiment or topic or other classes.
+
+Instructions:
+Rewrite the following educational text so that it becomes easier to understand.
+Pay special attention to the detected complex sentences.
+Preserve all Natural Language Processing terminology.
+Do not change the original meaning.
+Return only the rewritten text.
+Text:
+"The encoder takes as input a sequence of tokens and outputs a vector representation for each token. Encoders are usually masked language models, meaning
+they are trained by masking out a word, and learning to predict it by looking at surrounding words on both sides. Masked language models like BERT, RoBERTA, and
+others in the BERT family are encoder models. Encoder models are not generative
+models; they aren’t used to generate text. Instead encoder models are often used to
+create classifiers, for example where the input is text and the output is a label, for
+example for sentiment or topic or other classes. This is done by finetuning them
+(training them on supervised data). We’ll introduce encoder models in Chapter 9."

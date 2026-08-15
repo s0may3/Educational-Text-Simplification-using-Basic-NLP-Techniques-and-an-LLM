@@ -1,0 +1,23 @@
+{
+  "id": "T03",
+  "topic": "Word-Context Matrix",
+  "simplified_text": "Let's now look at the first method for creating **word vector embeddings**. This basic model for understanding word meaning uses a **co-occurrence matrix**, which is a way to show how often words appear together.\n\nWe'll define a specific type of co-occurrence matrix called the **word-context matrix**. In this matrix, each row represents a unique word from our vocabulary (the complete list of words we are studying). Each column, on the other hand, indicates how often other words in the vocabulary appear close to that specific row word.\n\nThis matrix will have a size of |V|\u00d7|V|, meaning its dimensions are the number of words in our vocabulary by the number of words in our vocabulary. Each individual cell in the matrix records the total count of times a specific row word (called the **target word**) and a specific column word (called the **context word**) appear near each other in a particular **training corpus** (our dataset of text).",
+  "original_analysis": {
+    "Words": 103,
+    "Sentences": 4,
+    "Average Sentence Length": 25.75,
+    "Flesch Reading Ease": 43.28,
+    "Flesch-Kincaid Grade": 13.37,
+    "Lexical Diversity": 0.52,
+    "Stop Word Ratio": 0.44
+  },
+  "simplified_analysis": {
+    "Words": 158,
+    "Sentences": 7,
+    "Average Sentence Length": 22.57,
+    "Flesch Reading Ease": 49.72,
+    "Flesch-Kincaid Grade": 11.86,
+    "Lexical Diversity": 0.5,
+    "Stop Word Ratio": 0.46
+  }
+}

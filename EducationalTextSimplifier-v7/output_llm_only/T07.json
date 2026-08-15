@@ -1,0 +1,23 @@
+{
+  "id": "T07",
+  "topic": "Encoder\u2013Decoder Architecture and the Bottleneck Problem",
+  "simplified_text": "The encoder-decoder model is simple because it clearly separates two key parts. The **encoder** first builds a **representation** of the **source text**. Then, the **decoder** uses this representation, also called the **context**, to create the **target text**. In the model we've discussed so far, this **context vector** is `hn`, which is the **hidden state** from the last (**nth**) **time step** of the source text. This final hidden state acts like a **bottleneck**: it must capture *all* the meaning from the source text. This is because the decoder only understands the source text based on the information contained in this single context vector (Fig. 13.20). As a result, important information from the beginning of a sentence, especially a long one, might not be fully represented in this context vector.",
+  "original_analysis": {
+    "Words": 122,
+    "Sentences": 4,
+    "Average Sentence Length": 30.5,
+    "Flesch Reading Ease": 47.48,
+    "Flesch-Kincaid Grade": 14.15,
+    "Lexical Diversity": 0.56,
+    "Stop Word Ratio": 0.52
+  },
+  "simplified_analysis": {
+    "Words": 128,
+    "Sentences": 8,
+    "Average Sentence Length": 16.0,
+    "Flesch Reading Ease": 60.71,
+    "Flesch-Kincaid Grade": 9.33,
+    "Lexical Diversity": 0.57,
+    "Stop Word Ratio": 0.48
+  }
+}
