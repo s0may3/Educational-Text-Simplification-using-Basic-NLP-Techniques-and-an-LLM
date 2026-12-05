@@ -1,8 +1,8 @@
 {
   "id": "T07",
   "topic": "Encoder\u2013Decoder Architecture and the Bottleneck Problem",
-  "rule_based_text": "\"The simplicity of the encoder-decoder model is its clean separation of the encoder\u2014 \u2014from the decoder, which uses this context to generate a target text. Clean separation builds a representation of the source text. In the model as we\u2019ve described it so far, this\ncontext vector is hn, the hidden state of the last (nth) time step of the source text.\n This final hidden state is thus acting as a bottleneck: it must represent absolutely everything about the meaning of the source text, since the only thing is what\u2019s in this context vector (Fig. 13.20). The only thing the decoder knows about the source text. Information\nat the beginning of the sentence, especially for long sentences, may not be equally\nwell represented in the context vector.\"",
-  "hybrid_text": "The encoder-decoder model is simple because it clearly separates the encoder from the decoder. The decoder then uses a context from the encoder to create a target text. This separation means the encoder's job is to build a representation of the source text. Up to this point, we've described the context vector as hn. This hn is the hidden state from the very last (nth) time step of processing the source text. This final hidden state acts like a bottleneck. It has to summarize all the meaning from the source text because the context vector is the only information the decoder receives about the source text (Fig. 13.20). However, this can lead to a problem: information from the beginning of the source text, especially in long sentences, might not be fully captured or equally represented in this context vector.",
+  "rule_based_text": "\"The simplicity of the encoder-decoder model is its clean separation of the encoder\u2014which builds a representation of the source text\u2014from the decoder. The decoder uses this context to generate a target text. In the model as we\u2019ve described it so far, this context vector is hn, the hidden state of the last (nth) time step of the source text. This final hidden state is thus acting as a bottleneck: it must represent absolutely everything about the meaning of the source text, since the only thing the decoder knows about the source text is what\u2019s in this context vector (Fig. 13.20). Information at the beginning of the sentence, especially for long sentences, may not be equally well represented in the context vector.\"",
+  "hybrid_text": "The encoder-decoder model is simple because it cleanly separates the encoder from the decoder. The encoder builds a representation of the source text, and the decoder uses this context to generate a target text. In the model as we have described it so far, this context vector is $h_n$, which is the hidden state of the last ($n$-th) time step of the source text. Because the only thing the decoder knows about the source text is contained within this context vector, this final hidden state acts as a bottleneck (Fig. 13.20). It must represent absolutely everything about the meaning of the source text. Consequently, information at the beginning of the sentence\u2014especially in long sentences\u2014may not be equally well represented in the context vector.",
   "original_analysis": {
     "Words": 122,
     "Sentences": 4,
@@ -13,23 +13,23 @@
     "Stop Word Ratio": 0.52
   },
   "rule_based_analysis": {
-    "Words": 126,
-    "Sentences": 6,
-    "Average Sentence Length": 21.0,
-    "Flesch Reading Ease": 55.93,
-    "Flesch-Kincaid Grade": 10.67,
-    "Lexical Diversity": 0.54,
+    "Words": 123,
+    "Sentences": 5,
+    "Average Sentence Length": 24.6,
+    "Flesch Reading Ease": 51.53,
+    "Flesch-Kincaid Grade": 12.08,
+    "Lexical Diversity": 0.55,
     "Stop Word Ratio": 0.52
   },
   "hybrid_analysis": {
-    "Words": 139,
-    "Sentences": 8,
-    "Average Sentence Length": 17.38,
-    "Flesch Reading Ease": 60.78,
-    "Flesch-Kincaid Grade": 9.1,
-    "Lexical Diversity": 0.52,
-    "Stop Word Ratio": 0.5
+    "Words": 123,
+    "Sentences": 6,
+    "Average Sentence Length": 20.5,
+    "Flesch Reading Ease": 53.28,
+    "Flesch-Kincaid Grade": 10.92,
+    "Lexical Diversity": 0.54,
+    "Stop Word Ratio": 0.51
   },
-  "split_count": 2,
+  "split_count": 1,
   "replaced_count": 0
 }

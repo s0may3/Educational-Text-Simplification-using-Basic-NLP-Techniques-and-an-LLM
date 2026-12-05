@@ -1,8 +1,8 @@
 {
   "id": "T01",
   "topic": "Embeddings",
-  "rule_based_text": "\"In this chapter we introduce embeddings, vector representations of the meaning of words. Words are learned directly from word distributions in texts. Embeddings lie at the heart of large language models and other modern applications. The static embeddings underlie the more powerful dynamic or contextualized embeddings like BERT that we will see in Chapter 9 and Chapter 8. The static embeddings we introduce here. The linguistic field is called vector semantics. The linguistic field studies embeddings and their meanings. Embeddings are also the first example in this book of representation learning, automatically learning useful representations of the input text. Finding such self-supervised ways instead of creating representations by hand via feature engineering, is an important principle of modern NLP.\". Such self-supervised ways to learn representations of language.",
-  "hybrid_text": "In this chapter, we will learn about embeddings. Embeddings are numerical representations (vectors) that capture the meaning of words. These representations are learned directly from how words appear and are used in texts. Embeddings are fundamental to large language models and many other modern applications. The static embeddings we'll introduce here are the foundation for more advanced types. These include dynamic or contextualized embeddings, like BERT, which you'll explore in Chapters 8 and 9. The linguistic field that studies embeddings and their meanings is called vector semantics. Embeddings are also the first example in this book of 'representation learning.' This is where systems automatically learn useful ways to represent the input text. Modern NLP strongly favors finding these 'self-supervised' methods to learn representations of language. This approach is preferred over creating representations manually, which is known as 'feature engineering.'",
+  "rule_based_text": "\"In this chapter we introduce embeddings, vector representations of the meaning of words that are learned directly from word distributions in texts. Embeddings lie at the heart of large language models and other modern applications. The static embeddings we introduce here underlie the more powerful dynamic or contextualized embeddings like BERT that we will see in Chapter 9 and Chapter 8. The linguistic field that studies embeddings and their meanings is called vector semantics. Embeddings are also the first example in this book of representation learning, automatically learning useful representations of the input text. Finding such self-supervised ways to learn representations of language, instead of creating representations by hand via feature engineering, is an important principle of modern NLP.\"",
+  "hybrid_text": "In this chapter, we introduce embeddings. These are vector representations of word meanings that computers learn directly from how words appear in texts. Embeddings lie at the heart of large language models and other modern applications. The static embeddings we cover here are the foundation for more powerful dynamic or contextualized embeddings, like BERT, which we will see in Chapter 8 and Chapter 9. The linguistic field that studies embeddings and word meanings is called vector semantics. Embeddings are also our first example of representation learning\u2014the process of automatically learning useful representations of input text. Finding these self-supervised ways to learn language representations, instead of creating them by hand through feature engineering, is an important principle of modern NLP.",
   "original_analysis": {
     "Words": 118,
     "Sentences": 6,
@@ -13,23 +13,23 @@
     "Stop Word Ratio": 0.42
   },
   "rule_based_analysis": {
-    "Words": 127,
-    "Sentences": 10,
-    "Average Sentence Length": 12.7,
-    "Flesch Reading Ease": 37.4,
-    "Flesch-Kincaid Grade": 11.2,
-    "Lexical Diversity": 0.61,
-    "Stop Word Ratio": 0.4
+    "Words": 118,
+    "Sentences": 6,
+    "Average Sentence Length": 19.67,
+    "Flesch Reading Ease": 31.01,
+    "Flesch-Kincaid Grade": 13.86,
+    "Lexical Diversity": 0.66,
+    "Stop Word Ratio": 0.42
   },
   "hybrid_analysis": {
-    "Words": 138,
-    "Sentences": 11,
-    "Average Sentence Length": 12.55,
-    "Flesch Reading Ease": 41.24,
-    "Flesch-Kincaid Grade": 10.65,
-    "Lexical Diversity": 0.67,
-    "Stop Word Ratio": 0.44
+    "Words": 119,
+    "Sentences": 7,
+    "Average Sentence Length": 17.0,
+    "Flesch Reading Ease": 36.73,
+    "Flesch-Kincaid Grade": 12.36,
+    "Lexical Diversity": 0.69,
+    "Stop Word Ratio": 0.42
   },
-  "split_count": 4,
+  "split_count": 0,
   "replaced_count": 0
 }

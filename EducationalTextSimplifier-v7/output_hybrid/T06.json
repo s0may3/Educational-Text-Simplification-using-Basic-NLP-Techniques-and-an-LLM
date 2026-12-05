@@ -1,8 +1,8 @@
 {
   "id": "T06",
   "topic": "Encoder Models (BERT)",
-  "rule_based_text": "\"The encoder takes as input a sequence of tokens and outputs a vector representation for each token. Encoders are usually masked language models, meaning\nthey are trained by masking out a word, and learning to predict it by looking at surrounding words on both sides. Masked language models like BERT, RoBERTA, and\nothers in the BERT family are encoder models. Encoder models are not productive\nmodels; they aren\u2019t used to generate text. Instead encoder models are often used to create classifiers, for example the output is a label, for example for sentiment or topic or other classes. Example where the input is text and. This is done by finetuning them\n(training them on supervised data). We\u2019ll introduce encoder models in Chapter 9.\"",
-  "hybrid_text": "An encoder receives a sequence of tokens (like words or sub-words) as input. It then converts each token into a numerical 'vector' representation. Encoders are typically 'masked language models.' This means they learn by having a word hidden (or 'masked out') in a sentence. Their task is to predict the missing word by looking at the words around it, both before and after. Examples of encoder models include masked language models like BERT, RoBERTA, and others from the BERT family.\n\nEncoder models are not 'productive models,' which means they don't generate new text. Instead, encoder models are often used to build 'classifiers.' These classifiers assign a label as output, such as identifying the sentiment (positive/negative), the topic, or other categories of a text. For example, if the input is text, a classifier might label it as positive sentiment. This is done by 'finetuning' these models, meaning they are further trained on 'supervised data' (data with correct labels). We will introduce encoder models in more detail in Chapter 9.",
+  "rule_based_text": "\"The encoder takes as input a sequence of tokens and outputs a vector representation for each token. Encoders are usually masked language models, meaning they are trained by masking out a word, and learning to predict it by looking at surrounding words on both sides. Masked language models like BERT, RoBERTA, and others in the BERT family are encoder models. Encoder models are not generative models; they aren\u2019t used to generate text. Instead encoder models are often used to create classifiers, for example where the input is text and the output is a label, for example for sentiment or topic or other classes. This is done by finetuning them (training them on supervised data). We\u2019ll introduce encoder models in Chapter 9.\"",
+  "hybrid_text": "The encoder takes a sequence of tokens as input and outputs a vector representation for each token. Encoders are usually masked language models. This means they are trained by hiding a word and learning to predict it by looking at the surrounding words on both sides. Masked language models like BERT, RoBERTA, and others in the BERT family are encoder models. Encoder models are not generative models, so they are not used to generate text. Instead, encoder models are often used to create classifiers. For example, the input can be text, and the output can be a label for sentiment, topic, or other classes. This is done by finetuning them, which means training them on supervised data. We will introduce encoder models in Chapter 9.",
   "original_analysis": {
     "Words": 120,
     "Sentences": 7,
@@ -13,23 +13,23 @@
     "Stop Word Ratio": 0.48
   },
   "rule_based_analysis": {
-    "Words": 121,
-    "Sentences": 8,
-    "Average Sentence Length": 15.12,
-    "Flesch Reading Ease": 56.13,
-    "Flesch-Kincaid Grade": 9.22,
+    "Words": 120,
+    "Sentences": 7,
+    "Average Sentence Length": 17.14,
+    "Flesch Reading Ease": 54.35,
+    "Flesch-Kincaid Grade": 9.97,
     "Lexical Diversity": 0.62,
     "Stop Word Ratio": 0.48
   },
   "hybrid_analysis": {
-    "Words": 169,
-    "Sentences": 12,
-    "Average Sentence Length": 14.08,
-    "Flesch Reading Ease": 55.65,
-    "Flesch-Kincaid Grade": 8.97,
+    "Words": 124,
+    "Sentences": 9,
+    "Average Sentence Length": 13.78,
+    "Flesch Reading Ease": 62.12,
+    "Flesch-Kincaid Grade": 8.05,
     "Lexical Diversity": 0.63,
-    "Stop Word Ratio": 0.47
+    "Stop Word Ratio": 0.5
   },
-  "split_count": 1,
-  "replaced_count": 1
+  "split_count": 0,
+  "replaced_count": 0
 }

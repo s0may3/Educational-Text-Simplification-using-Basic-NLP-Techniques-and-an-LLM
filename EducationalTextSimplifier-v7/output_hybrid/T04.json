@@ -1,8 +1,8 @@
 {
   "id": "T04",
   "topic": "Word2Vec (SGNS)",
-  "rule_based_text": "\"In this section we introduce one method for computing embeddings: skip-g\nSGNS with negative sampling, sometimes called SGNS. The skip-g algorithm is one of two algorithms in a software package called word2vec, and so sometimes the algorithm is loosely referred to as word2vec (Mikolov et al. 2013a, Mikolov et al.\n2013b). The word2vec methods are fast, efficient to train, and easily available online with code and pretrained embeddings. Word2vec embeddings are static embeddings, meaning that the method learns one fixed embedding for each word in the vocabulary. In Chapter 9 we\u2019ll introduce methods for learning dynamic contextual embeddings like the popular family of BERT representations.\". BERT representations in which the vector for each word is different in different context.",
-  "hybrid_text": "In this section, we'll introduce one way to compute word embeddings: skip-g SGNS with negative sampling, often just called SGNS. The skip-g algorithm is one of two algorithms found in a software package called word2vec. Because of this, the skip-g algorithm is sometimes informally referred to as 'word2vec' itself (Mikolov et al. 2013a, Mikolov et al. 2013b). Word2vec methods are fast, efficient to train, and readily available online with code and pre-trained embeddings. Word2vec embeddings are *static embeddings*, meaning that this method learns one fixed embedding for each word in the vocabulary. In Chapter 9, we\u2019ll introduce methods for learning *dynamic contextual embeddings*, like the popular BERT representations, where the vector for each word changes depending on its context.",
+  "rule_based_text": "\"In this section we introduce one method for computing embeddings: skip-gram SGNS with negative sampling, sometimes called SGNS. The skip-gram algorithm is one of two algorithms in a software package called word2vec. So sometimes the algorithm is loosely referred to as word2vec (Mikolov et al. 2013a, Mikolov et al. 2013b). The word2vec methods are fast, efficient to train, and easily available online with code and pretrained embeddings. Word2vec embeddings are static embeddings, meaning that the method learns one fixed embedding for each word in the vocabulary. In Chapter 9 we\u2019ll introduce methods for learning dynamic contextual embeddings like the popular family of BERT representations, in which the vector for each word is different in different contexts.\"",
+  "hybrid_text": "In this section, we introduce skip-gram with negative sampling, a method for computing embeddings that is sometimes called SGNS. The skip-gram algorithm is one of two algorithms in a software package called word2vec. For this reason, the algorithm is sometimes loosely referred to as word2vec (Mikolov et al. 2013a, Mikolov et al. 2013b). The word2vec methods are fast, efficient to train, and easily available online with code and pretrained embeddings. Word2vec embeddings are static embeddings, meaning that the method learns one fixed embedding for each word in the vocabulary. In Chapter 9, we will introduce methods for learning dynamic contextual embeddings. One popular family of these is BERT representations, where the vector for each word changes depending on its context.",
   "original_analysis": {
     "Words": 112,
     "Sentences": 5,
@@ -13,23 +13,23 @@
     "Stop Word Ratio": 0.42
   },
   "rule_based_analysis": {
-    "Words": 114,
+    "Words": 111,
     "Sentences": 6,
-    "Average Sentence Length": 19.0,
-    "Flesch Reading Ease": 47.4,
-    "Flesch-Kincaid Grade": 10.87,
-    "Lexical Diversity": 0.6,
+    "Average Sentence Length": 18.5,
+    "Flesch Reading Ease": 47.8,
+    "Flesch-Kincaid Grade": 10.71,
+    "Lexical Diversity": 0.61,
     "Stop Word Ratio": 0.41
   },
   "hybrid_analysis": {
-    "Words": 116,
-    "Sentences": 6,
-    "Average Sentence Length": 19.33,
-    "Flesch Reading Ease": 50.95,
-    "Flesch-Kincaid Grade": 10.38,
-    "Lexical Diversity": 0.66,
-    "Stop Word Ratio": 0.41
+    "Words": 115,
+    "Sentences": 7,
+    "Average Sentence Length": 16.43,
+    "Flesch Reading Ease": 51.32,
+    "Flesch-Kincaid Grade": 9.83,
+    "Lexical Diversity": 0.63,
+    "Stop Word Ratio": 0.44
   },
   "split_count": 1,
-  "replaced_count": 3
+  "replaced_count": 0
 }
