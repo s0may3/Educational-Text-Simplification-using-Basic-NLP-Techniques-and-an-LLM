@@ -32,12 +32,14 @@ average sentence length).
 
 **Rule-Based Pre-Simplification Engine**
 
-1. **Sentence Structure Simplification**: two dependency-based splitting rules (coordinate
-   clauses via `conj` + `cc`, and relative clauses via `relcl`, with the antecedent noun phrase
-   rebuilt as the new subject).
+1. **Sentence Structure Simplification**: two dependency-based splitting rules: coordinated full
+   clauses (`conj` + `cc`) and non-restrictive relative clauses (`, which` / `, who`, via `relcl`),
+   where the relative pronoun is replaced by the antecedent noun phrase. A split is accepted only
+   when both resulting sentences are grammatically complete (own subject + finite verb).
 2. **Lexical Simplification**: content words with a Zipf frequency below 4.0 (`wordfreq`) are
-   replaced by a more frequent synonym from the first WordNet sense. A whitelist of 65 NLP terms
-   and a light-verb blocklist restrict the replacements.
+   replaced by a more frequent synonym from the first WordNet sense. A whitelist of 87 NLP terms,
+   a light-verb blocklist and a hyphenated-term check restrict the replacements, and the synonym
+   is re-inflected to the original word form with `lemminflect`.
 3. **Automatic Glossary Generation**: spaCy `PhraseMatcher` finds which terms from a manually
    curated NLP glossary occur in the text and returns their definitions. It does not change the text.
 
@@ -56,12 +58,15 @@ Mean values over the ten documents:
 | --- | --- | --- | --- |
 | Original | 38.54 | 14.28 | 26.43 |
 | LLM-Only | 49.98 | 10.28 | 15.94 |
-| Rule-Based-Only | 45.91 | 11.44 | 18.93 |
-| Hybrid | 49.09 | 10.54 | 16.97 |
+| Rule-Based-Only | 40.56 | 13.49 | 24.27 |
+| Hybrid | 49.15 | 10.63 | 17.36 |
 
-- Without any LLM, the Rule-Based Engine reaches about **64%** of the FRE improvement
-  obtained by LLM-Only: (45.91 − 38.54) / (49.98 − 38.54) ≈ 0.64.
-- Hybrid stays close to LLM-Only on average but does not outperform it.
+- Without any LLM, the Rule-Based Engine reaches about **18%** of the FRE improvement
+  obtained by LLM-Only: (40.56 − 38.54) / (49.98 − 38.54) ≈ 0.18. The rules are deliberately
+  conservative: 4 sentence splits and 4 word replacements across the ten documents, all
+  grammatically correct.
+- Hybrid stays close to LLM-Only on average (higher in 6 of 10 documents) but does not
+  outperform it on the mean.
 - A small peer evaluation (6 responses, 3 documents, LLM-Only outputs) found that respondents
   preferred the simplified texts, with a mean clarity score of 3.5 / 5.
 
@@ -69,12 +74,15 @@ Mean values over the ten documents:
 
 ## Known limitations
 
-- The readability formulas only measure surface features. Part of the Rule-Based gain comes
-  from splits that produced incomplete sentence fragments (e.g. in T01, T06, T07, T08, T10).
-- Module 2 changed some technical terms: `skip-gram` → `skip-g` (the whitelist is checked token
-  by token), `generative` → `productive`, `discrete` → `distinct`. Some of these errors remain in
-  the Hybrid output. Replacements are inserted in base form, so inflection can be lost.
-- LLM outputs are not deterministic; repeated runs give different document-level scores.
+- The readability formulas only measure surface features. An earlier, less restrictive version
+  of the rules scored higher (FRE 45.91) but produced incomplete sentence fragments and changed
+  some technical terms (e.g. `skip-gram` → `skip-g`); the final version removes these errors at
+  the cost of lower coverage.
+- Module 2 uses the first WordNet sense without word-sense disambiguation, and the whitelist only
+  protects the terms listed in it.
+- LLM outputs are not deterministic; repeated runs give different document-level scores. Five
+  documents are not changed by the rules, so their LLM-Only vs. Hybrid differences come from
+  this variability alone.
 - Ten paragraphs from a single textbook and a single LLM: results should not be generalized.
 
 The full discussion is in the [project report](overleaf_nlp_report_final.pdf).
@@ -88,7 +96,8 @@ EducationalTextSimplifier-v7/
   data/
     dataset.csv                        # 10 paragraphs: id, chapter, topic, source, original_text
   notebooks/
-    EducationalTextSimplifier (12).ipynb   # the full final pipeline and evaluation
+    EducationalTextSimplifier_final.ipynb  # the full final pipeline and evaluation
+    EducationalTextSimplifier (12).ipynb   # previous version (before the rule-based fixes)
     EducationalTextSimplifier_beforemeet.ipynb  # earlier LLM-Only version
   output/                              # outputs of the early LLM-Only runs (original, prompt, simplified, metrics.json)
   output_llm_only/                     # final LLM-Only results (one JSON per document, also used as a cache)
