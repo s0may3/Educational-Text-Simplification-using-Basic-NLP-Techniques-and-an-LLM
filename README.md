@@ -65,7 +65,7 @@ Mean values over the ten documents:
 - A small peer evaluation (6 responses, 3 documents, LLM-Only outputs) found that respondents
   preferred the simplified texts, with a mean clarity score of 3.5 / 5.
 
-![Three-way comparison](report/three_way_comparison_chart.png)
+![Three-way comparison](EducationalTextSimplifier-v7/report/three_way_comparison_chart.png)
 
 ## Known limitations
 
@@ -77,20 +77,25 @@ Mean values over the ten documents:
 - LLM outputs are not deterministic; repeated runs give different document-level scores.
 - Ten paragraphs from a single textbook and a single LLM: results should not be generalized.
 
-The full discussion is in the project report.
+The full discussion is in the [project report](overleaf_nlp_report_final.pdf).
 
 ## Repository structure
 
 ```
-data/
-  dataset.csv            # 10 paragraphs: id, chapter, topic, source, original_text
-notebooks/
-  EducationalTextSimplifier.ipynb   # the full pipeline and evaluation
-output/                  # outputs of the early LLM-Only runs (original, prompt, simplified, metrics.json)
-output_llm_only/         # final LLM-Only results (one JSON per document, also used as a cache)
-output_hybrid/           # final Hybrid results, incl. the rule-based text and all metrics
-output_final/            # per-document summary: original, rule-based, hybrid, glossary, metrics
-report/                  # report files and the three-way comparison chart
+overleaf_nlp_report_final.pdf          # final project report
+requirements.txt
+EducationalTextSimplifier-v7/
+  data/
+    dataset.csv                        # 10 paragraphs: id, chapter, topic, source, original_text
+  notebooks/
+    EducationalTextSimplifier (12).ipynb   # the full final pipeline and evaluation
+    EducationalTextSimplifier_beforemeet.ipynb  # earlier LLM-Only version
+  output/                              # outputs of the early LLM-Only runs (original, prompt, simplified, metrics.json)
+  output_llm_only/                     # final LLM-Only results (one JSON per document, also used as a cache)
+  output_hybrid/                       # final Hybrid results, incl. the rule-based text and all metrics
+  output_final/                        # per-document summary: original, rule-based, hybrid, glossary, metrics
+  report/
+    three_way_comparison_chart.png     # chart produced by the notebook
 ```
 
 ## How to run
@@ -105,16 +110,16 @@ report/                  # report files and the three-way comparison chart
    The notebook downloads the NLTK `wordnet` and `omw-1.4` data on first run.
 
 2. Create a Gemini API key in [Google AI Studio](https://aistudio.google.com/) and put it in a
-   `.env` file in the repository root (never commit this file):
+   `.env` file inside the `EducationalTextSimplifier-v7/` folder (never commit this file):
 
    ```
    GOOGLE_API_KEY=your_key_here
    ```
 
-3. Start Jupyter from the `notebooks/` folder (paths such as `../data/dataset.csv` and
+3. Start Jupyter from the `EducationalTextSimplifier-v7/notebooks/` folder (paths such as `../data/dataset.csv` and
    `../.env` are relative to it) and run the cells in order.
 
-Gemini results are cached in `output_llm_only/` and `output_hybrid/`. Delete a document's JSON
+Gemini results are cached in `EducationalTextSimplifier-v7/output_llm_only/` and `EducationalTextSimplifier-v7/output_hybrid/`. Delete a document's JSON
 file to request it again. The free tier is rate-limited, so the notebook waits 15 seconds
 between calls and retries up to five times on 429/503 errors.
 
