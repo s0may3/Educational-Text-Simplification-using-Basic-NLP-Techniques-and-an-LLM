@@ -1,0 +1,10 @@
+nltk
+spacy
+textstat
+wordfreq
+pandas
+matplotlib
+scikit-learn
+google-genai
+python-dotenv
+jupyter
